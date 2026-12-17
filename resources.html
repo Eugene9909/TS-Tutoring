@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Learning Centre | TS Tutoring Services</title>
+    <link href="css/style.css" rel="stylesheet"/>
+  </head>
+  <body data-analytics="public" data-page="Learning centre">
+    <header>
+      <nav>
+        <a href="index.html"><img alt="TS Tutoring Services" src="assets/logo.jpg"/></a>
+        <div class="links">
+          <a href="index.html">Home</a>
+          <a href="index.html#fees">Fees</a>
+          <a class="btn" href="index.html#booking">Book an enquiry</a>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap library-hero">
+          <div>
+            <p class="eyebrow">TS Tutoring • Learning centre</p>
+            <h1>Prepare with confidence.</h1>
+            <p>Explore past examination papers, marking guidelines and practice resources for your grade.</p>
+            <a class="btn" href="#search-library">Find a paper</a>
+          </div>
+          <img alt="Exercise books and study materials" src="assets/study-materials.jpg"/>
+        </div>
+      </section>
+      <section class="wrap" id="search-library">
+        <p class="eyebrow">Exam preparation</p>
+        <h2>Find your study resources</h2>
+        <p class="muted">Choose your grade, subject and exam session. Individual papers are listed where available; other grades have source collections below.</p>
+        <div class="search-panel">
+          <label>Search papers<input id="query" placeholder="e.g. Mathematics Paper 1" type="search"/></label>
+          <div class="filter-grid">
+            <label>Grade<select id="grade"><option value="">All grades</option></select></label>
+            <label>Subject<select id="subject"><option value="">All subjects</option></select></label>
+            <label>Year<select id="year"><option value="">All years</option></select></label>
+            <label>Exam session<select id="term"><option value="">All sessions</option></select></label>
+          </div>
+          <button class="reset" id="reset" type="button">Clear filters</button>
+        </div>
+        <p class="muted" id="count" role="status"></p>
+        <div class="grid" id="results"></div>
+        <p class="note">Files are hosted by the original education sources. PDF links open in your browser where supported; ZIP files need to be extracted. Internet access is required.</p>
+        <div class="collection-section">
+          <h2>Browse source collections</h2>
+          <p class="muted">For Grades 1–9, use practice assessments and exemplars rather than assuming national exam papers exist for every grade.</p>
+          <div class="grid" id="collections"></div>
+        </div>
+        <noscript>Enable JavaScript to use the filters. <a href="https://www.ecexams.co.za/ExaminationPapers.htm">Browse exam collections</a>.</noscript>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">TS Tutoring Services (Pty) Ltd · Enforcing Success!</div>
+    </footer>
+    <script src="js/papers.js"></script>
+    <script src="js/library.js"></script>
+    <script src="js/analytics.js"></script>
+  </body>
+</html>

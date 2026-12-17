@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Dashboard preview | TS Tutoring</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dashboard">
+    <header><nav><a href="index.html"><img src="assets/logo.jpg" alt="TS Tutoring"></a><strong>Management dashboard</strong><a href="index.html">Website ↗</a></nav></header>
+    <main class="dash-wrap">
+        <div class="dash-heading"><div><p class="eyebrow">DEEPSTRIDE TECHNOLOGIES</p><h1>Business overview</h1><p>Understand how people engage with your website.</p></div><div><label for="mode">Data source</label><select id="mode"><option value="demo">Illustrative data</option><option value="local">This browser only</option></select></div></div>
+        <p id="notice" class="dash-notice" role="status"></p>
+        <div class="dash-toolbar"><label for="period">Reporting period</label><select id="period"><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select><button id="refresh" class="btn" type="button">Refresh</button></div>
+        <section class="dash-metrics" id="metrics" aria-label="Website metrics"></section>
+        <div class="dash-panels">
+            <section class="dash-panel"><h2>Daily visits</h2><p class="muted">Browser sessions, not verified unique people.</p><div id="trend" class="trend" aria-label="Daily visits chart"></div></section>
+            <section class="dash-panel"><h2>Popular pages</h2><p class="muted">Page views in the selected period.</p><div id="pages"></div></section>
+        </div>
+        <section class="dash-panel"><h2>Management roadmap</h2><div class="dash-modules"><article><h3>Learner management</h3><p>Planned · Registration and records</p></article><article><h3>Enquiries</h3><p>Planned · Secure enquiry inbox</p></article><article><h3>Learning materials</h3><p><a href="resources.html">Open existing resource library ↗</a></p></article><article><h3>Attendance &amp; fees</h3><p>Planned · Business administration</p></article></div></section>
+        <p class="note">Client review only. This page has no authentication and must not be deployed as a private admin portal. No learner or parent information is collected by these analytics.</p>
+    </main>
+    <footer><div class="wrap">TS Tutoring Services · Dashboard concept by DeepStride Technologies</div></footer>
+    <script src="js/analytics.js"></script><script src="js/dashboard.js"></script>
+</body>
+</html>
